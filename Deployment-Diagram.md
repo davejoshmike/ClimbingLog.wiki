@@ -1,1 +1,1 @@
-![UI Diagram](https://github.com/davejoshmike/ClimbingLog/blob/master/materials/deploy_diagram.PNG)
+![UI Diagram](https://github.com/CS262f-TheFantasticFive/ClimbingLog/blob/master/materials/deploy_diagram.PNG)
